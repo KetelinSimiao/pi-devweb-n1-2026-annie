@@ -1,4 +1,14 @@
 
+
+
+
+:root {
+    --vlibras-btn-outline: 2px solid #A85F79;
+    --vlibras-btn-focus-visible-outline: 3px solid #A85F79;
+    --vlibras-btn-focus-visible-shadow: 0 0 10px 4px #C6A15B;
+    --vlibras-btn-hover-filter: brightness(1.2);
+}
+
 :root {
     --fonte-titulo: 'Cinzel', serif;
     --fonte-logo: 'Great Vibes', cursive;
@@ -246,16 +256,17 @@ a {
 }
 
 .lista-colecoes {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    display: flex;
+    flex-wrap: wrap;
     gap: 20px;
 }
 
 .card-colecao {
     display: flex;
+    flex: 1 1 calc(25% - 15px);
     flex-direction: column;
     align-items: center;
-    height: 100%;
+    min-width: 0;
     padding: 18px;
     background-color: var(--branco);
     border: 1px solid var(--rosa-borda);
@@ -373,8 +384,8 @@ a {
 }
 
 #formPersonalizado {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    display: flex;
+    flex-wrap: wrap;
     gap: 20px;
     max-width: 800px;
     margin: 0 auto;
@@ -388,12 +399,13 @@ a {
 .campo-formulario {
     display: flex;
     flex-direction: column;
+    flex: 1 1 100%;
     gap: 8px;
     min-width: 0;
 }
 
-.campo-formulario:nth-child(n+3) {
-    grid-column: 1 / -1;
+.campo-formulario:nth-child(-n+2) {
+    flex: 1 1 calc(50% - 10px);
 }
 
 .campo-formulario label {
@@ -435,8 +447,8 @@ a {
 }
 
 .btn-personalizado {
-    grid-column: 1 / -1;
-    justify-self: start;
+    flex: 0 0 auto;
+    align-self: flex-start;
     padding: 13px 25px;
     border: none;
     border-radius: 30px;
@@ -455,7 +467,7 @@ a {
 }
 
 .aviso-formulario {
-    grid-column: 1 / -1;
+    flex: 1 1 100%;
     margin: 0;
     color: #755866;
     font-size: 14px;
@@ -495,15 +507,17 @@ a {
 }
 
 .lista-depoimentos {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    display: flex;
+    flex-wrap: wrap;
     gap: 20px;
 }
 
 .card-depoimento {
     display: flex;
+    flex: 1 1 calc(33.333% - 14px);
     flex-direction: column;
     align-items: center;
+    min-width: 0;
     padding: 30px 24px;
     background-color: var(--rosa-claro);
     border: 1px solid var(--rosa-borda);
@@ -549,10 +563,15 @@ a {
 }
 
 .footer-conteudo {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    display: flex;
+    flex-wrap: wrap;
     gap: 40px;
     padding-bottom: 35px;
+}
+
+.footer-conteudo > * {
+    flex: 1 1 calc(33.333% - 27px);
+    min-width: 0;
 }
 
 .footer-marca h2 {
@@ -666,20 +685,20 @@ textarea:focus:not(:focus-visible) {
         height: 420px;
     }
 
-    .lista-colecoes {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+    .card-colecao {
+        flex-basis: calc(50% - 10px);
     }
 
-    .lista-depoimentos {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+    .card-depoimento {
+        flex-basis: calc(50% - 10px);
     }
 
-    .footer-conteudo {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+    .footer-conteudo > * {
+        flex-basis: calc(50% - 20px);
     }
 
     .footer-contato {
-        grid-column: 1 / -1;
+        flex-basis: 100%;
     }
 }
 
@@ -720,19 +739,30 @@ textarea:focus:not(:focus-visible) {
         gap: 16px;
     }
 
+    .campo-formulario:nth-child(-n+2) {
+        flex-basis: 100%;
+    }
+
     .lista-depoimentos {
-        grid-template-columns: 1fr;
         max-width: 480px;
         margin: 0 auto;
     }
 
+    .card-depoimento {
+        flex-basis: 100%;
+    }
+
     .footer-conteudo {
-        grid-template-columns: 1fr;
+        flex-direction: column;
         gap: 28px;
     }
 
+    .footer-conteudo > * {
+        flex-basis: 100%;
+    }
+
     .footer-contato {
-        grid-column: auto;
+        flex-basis: auto;
     }
 }
 
@@ -741,11 +771,8 @@ textarea:focus:not(:focus-visible) {
         height: 250px;
     }
 
-    .lista-colecoes {
-        grid-template-columns: 1fr;
-    }
-
     .card-colecao {
+        flex-basis: 100%;
         width: 100%;
         max-width: 380px;
         margin: 0 auto;
@@ -756,17 +783,11 @@ textarea:focus:not(:focus-visible) {
     }
 
     #formPersonalizado {
-        grid-template-columns: 1fr;
         padding: 20px;
-    }
-
-    .campo-formulario:nth-child(n+3) {
-        grid-column: 1;
     }
 
     .btn-personalizado {
         width: 100%;
-        justify-self: stretch;
     }
 
     .footer {

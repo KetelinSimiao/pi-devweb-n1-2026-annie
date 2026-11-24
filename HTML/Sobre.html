@@ -1,28 +1,30 @@
+
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Medelin | Ateliê</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link
-        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Great+Vibes&family=Lato:wght@400;500;700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Great+Vibes&family=Lato:wght@400;500;700&display=swap" rel="stylesheet">
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
+    <link rel="stylesheet" href="../CSS/style.css">
     <link rel="stylesheet" href="../CSS/sobre.css">
 
-    <link rel="stylesheet" href="../CSS/style.css">
+    <script src="../script.js" defer></script>
 </head>
 
 <body>
+
     <header>
         <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top" aria-label="Navegação principal">
             <div class="container">
@@ -34,7 +36,6 @@
 
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuMedelin"
                     aria-controls="menuMedelin" aria-expanded="false" aria-label="Abrir ou fechar menu de navegação">
-
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
@@ -47,33 +48,25 @@
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link" href="../HTML/Colecao.html">Coleções</a>
+                            <a class="nav-link" href="./Colecao.html">Coleções</a>
                         </li>
 
-
-
                         <li class="nav-item">
-                            <a class="nav-link" href="#personalizados">Personalizados</a>
+                            <a class="nav-link" href="../index.html#personalizados">Personalizados</a>
                         </li>
 
                         <li class="nav-item">
                             <a class="nav-link" href="./Sobre.html">Sobre</a>
                         </li>
 
+                        <li class="nav-item">
+                            <a class="nav-link" href="./Empresa.html">Nossa Empresa</a>
+                        </li>
+
                         <li class="nav-item ms-lg-3">
                             <button class="btn btn-outline-secondary" id="btnTema" type="button"
                                 aria-label="Ativar modo escuro" aria-pressed="false">
                                 <i class="bi bi-moon" aria-hidden="true"></i>
-                            </button>
-                        </li>
-
-
-
-                        <li class="nav-item ms-lg-3">
-                            <button class="btn btn-outline-secondary" id="btnCarrinho" type="button"
-                                aria-label="Carrinho de compras">
-                                <i class="bi bi-bag" aria-hidden="true"></i>
-                                <span id="contadorCarrinho" aria-live="polite" aria-atomic="true">0</span>
                             </button>
                         </li>
 
@@ -86,73 +79,96 @@
 
     <main>
 
+        <section id="sobre">
 
-        <section>
             <div class="titulo-sobre">
                 <h1>Sobre Nós</h1>
             </div>
+
             <div class="frase-de-efeito">
-                <h2>"A arte entrou na minha vida como um refugio e virou meu Empreendimento" </h2>
+                <h2>"A arte entrou na minha vida como um refúgio e virou meu Empreendimento"</h2>
             </div>
+
             <div class="biografia">
 
-
-
                 <div class="descricao-biografia">
-                <p> Meu nome é Medelin Simião Barbosa, tenho 44 anos, sou casada com Vanderlei há 22 anos e sou mãe
-                    de três filhos: Ketelin, Richard e Raick. Deus também me presenteou com dois netos maravilhosos,
-                    Alice e Ravi, que são grandes alegrias em minha vida.
-                    <br>
-                    Em determinado momento da minha trajetória, enfrentei um período muito difícil, marcado por uma
-                    depressão profunda. O mais inesperado é que isso aconteceu justamente em uma das melhores fases
-                    da
-                    minha vida: eu tinha minha família, minha casa e minha profissão. Mesmo tendo tantos motivos
-                    para
-                    agradecer, estava passando por uma batalha emocional que não conseguia compreender.
-                    <br>
-                    Durante o acompanhamento terapêutico, minha psicóloga sugeriu que eu começasse a fazer algum
-                    tipo de
-                    artesanato, como uma forma de ocupar a mente e encontrar algo que me trouxesse prazer e
-                    motivação.
-                    <br>
-                    Foi então que comecei a pesquisar sobre a arte em gesso. Como desejava me aproximar ainda mais
-                    da
-                    minha fé, decidi criar uma imagem religiosa personalizada para mim. O que começou como uma
-                    atividade
-                    terapêutica e um momento de conexão com Deus acabou se transformando em algo muito maior.
-                    <br>
-                    Quando meus colegas da comunidade conheceram meu trabalho, começaram a surgir as primeiras
-                    encomendas. Foi nesse momento que percebi que aquele hobby poderia se transformar em uma
-                    oportunidade de empreender.
-                    <br>
-                    Assim nasceu meu sonho de transformar a arte em gesso em um negócio, unindo minha fé, minha
-                    criatividade e o desejo de levar beleza, carinho e significado para a vida de outras pessoas.
 
-                </p>
+                    <p>
+                        Meu nome é Medelin Simião Barbosa, tenho 44 anos, sou casada com Vanderlei há 22 anos e sou mãe
+                        de três filhos: Ketelin, Richard e Raick. Deus também me presenteou com dois netos maravilhosos,
+                        Alice e Ravi, que são grandes alegrias em minha vida.
+
+                        <br><br>
+
+                        Em determinado momento da minha trajetória, enfrentei um período muito difícil, marcado por uma
+                        depressão profunda. O mais inesperado é que isso aconteceu justamente em uma das melhores fases
+                        da minha vida: eu tinha minha família, minha casa e minha profissão. Mesmo tendo tantos motivos
+                        para agradecer, estava passando por uma batalha emocional que não conseguia compreender.
+
+                        <br><br>
+
+                        Durante o acompanhamento terapêutico, minha psicóloga sugeriu que eu começasse a fazer algum
+                        tipo de artesanato, como uma forma de ocupar a mente e encontrar algo que me trouxesse prazer e
+                        motivação.
+
+                        <br><br>
+
+                        Foi então que comecei a pesquisar sobre a arte em gesso. Como desejava me aproximar ainda mais
+                        da minha fé, decidi criar uma imagem religiosa personalizada para mim. O que começou como uma
+                        atividade terapêutica e um momento de conexão com Deus acabou se transformando em algo muito maior.
+
+                        <br><br>
+
+                        Quando meus colegas da comunidade conheceram meu trabalho, começaram a surgir as primeiras
+                        encomendas. Foi nesse momento que percebi que aquele hobby poderia se transformar em uma
+                        oportunidade de empreender.
+
+                        <br><br>
+
+                        Assim nasceu meu sonho de transformar a arte em gesso em um negócio, unindo minha fé, minha
+                        criatividade e o desejo de levar beleza, carinho e significado para a vida de outras pessoas.
+                    </p>
+
                 </div>
-                  <div class="depoimento">
-                <video width="300" height="300" controls>
-                    <source src="https://youtu.be/2EwViQxSJJQ?list=RD2EwViQxSJJQ" type="video/mp4">
 
-                </video>
+                <div class="depoimento">
+                    <iframe
+                        width="300"
+                        height="300"
+                        src=""
+                        title="Depoimento da Medelin"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
             </div>
-            </div>
-          
+
         </section>
+
         <section>
+
             <div class="titulo-producao">
                 <h2>Processo de Produção</h2>
             </div>
+
             <div class="descricao-producao">
                 <p>Segue abaixo um vídeo com uma parte do nosso processo de produção:</p>
             </div>
-            <div class="video-producao">
-                <video width="1200" height="600" controls>
-                    <source src="https://youtu.be/2EwViQxSJJQ?list=RD2EwViQxSJJQ" type="video/mp4">
 
-                </video>
+            <div class="video-producao">
+                <iframe
+                    width="1200"
+                    height="600"
+                    src="https://www.youtube.com/embed/2EwViQxSJJQ"
+                    title="Processo de produção Medelin Art Gesso"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
             </div>
+
         </section>
+
     </main>
 
     <footer class="footer">
@@ -165,7 +181,7 @@
                     <h2>Medelin</h2>
                     <span>Ateliê</span>
 
-                    <img src="./imagens/logo.png" alt="Logo da Medelin Art Gesso">
+                    <img src="../imagens/logo.png" alt="Logo da Medelin Art Gesso">
 
                     <p>
                         Arte sacra produzida com cuidado,
@@ -174,15 +190,19 @@
                 </div>
 
                 <nav class="footer-links" aria-label="Navegação do rodapé">
+
                     <h3>Navegação</h3>
 
-                    <a href="#inicio">Início</a>
-                    <a href="#colecoes">Nossas Coleções</a>
-                    <a href="galeria.html">Galeria</a>
-                    <a href="#personalizados">Personalizados</a>
+                    <a href="../index.html">Início</a>
+                    <a href="./Colecao.html">Nossas Coleções</a>
+                    <a href="../index.html#personalizados">Personalizados</a>
+                    <a href="./Sobre.html">Sobre</a>
+                    <a href="./Empresa.html">Nossa Empresa</a>
+
                 </nav>
 
                 <div class="footer-contato">
+
                     <h3>Vamos conversar?</h3>
 
                     <p>
@@ -190,9 +210,10 @@
                         Entre em contato e solicite seu orçamento.
                     </p>
 
-                    <a href="#personalizados" class="btn-footer">
+                    <a href="../index.html#personalizados" class="btn-footer">
                         Solicitar orçamento
                     </a>
+
                 </div>
 
             </div>
@@ -204,10 +225,18 @@
         </div>
 
     </footer>
-    <script src="../script.js" defer></script>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
     <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
 
-</body>
+    <script>
+        new window.VLibras.Widget({
+            rootPath: 'https://vlibras.gov.br/app',
+            avatar: 'icaro',
+            position: 'R'
+        });
+    </script>
 
+</body>
 </html>

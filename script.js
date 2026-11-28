@@ -33,3 +33,28 @@ if (btnTema) {
         localStorage.setItem("tema", novoTema);
     });
 }
+
+const formPersonalizado = document.getElementById('formPersonalizado');
+
+if (formPersonalizado) {
+    formPersonalizado.addEventListener('submit', function (event) {
+        event.preventDefault();
+
+        const nome = document.getElementById('nome').value.trim();
+        const whatsapp = document.getElementById('whatsapp').value.trim();
+        const tipoPeca = document.getElementById('tipoPeca').value;
+        const descricao = document.getElementById('descricao').value.trim();
+
+        const numeroAtelie = '5511932343408';
+
+        const mensagem =
+            `Olá, Medelin Ateliê! Gostaria de solicitar um orçamento:\n\n` +
+            `*Nome:* ${nome}\n` +
+            `*WhatsApp:* ${whatsapp}\n` +
+            `*Peça desejada:* ${tipoPeca}\n` +
+            `*Detalhes:* ${descricao}`;
+
+        const urlWhatsApp = `https://wa.me/${5511932343408}?text=${encodeURIComponent(mensagem)}`;
+        window.open(urlWhatsApp, '_blank');
+    });
+}

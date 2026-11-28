@@ -80,17 +80,25 @@
     </header>
 
     <main id="conteudo-principal">
-
-        <section id="inicio" class="video-destaque" aria-label="Apresentação da Medelin">
-            <div class="container-video">
-                <iframe
-                    src="https://www.youtube.com/embed/p9XCzOL34oI?autoplay=1&mute=1&loop=1&playlist=p9XCzOL34oI"
-                    title="Vídeo Medelin Art Gesso"
-                    allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
-                    allowfullscreen>
-                </iframe>
-            </div>
-        </section>
+<section id="inicio" class="video-destaque" aria-label="Apresentação da Medelin">
+    <div class="container-video">
+        <video autoplay muted loop playsinline>
+            <source src="./imagens/videoinicial.mp4" type="video/mp4">
+            Seu navegador não suporta vídeos.
+        </video>
+<div class="video-conteudo">
+    <h1 class="titulo-video">Arte sacra feita à mão com fé e carinho</h1>
+    <a href="#colecoes" class="btn-video">
+        Conheça nossas coleções
+    </a>
+</div>
+        <div class="video-conteudo">
+            <a href="#colecoes" class="btn-video">
+                Conheça nossas coleções
+            </a>
+        </div>
+    </div>
+</section>
 
         <section id="colecoes" class="colecoes" aria-labelledby="titulo-colecoes">
 
@@ -329,7 +337,9 @@
             position: 'R'
         });
     </script>
-
+ <button type="submit" class="btn-personalizado">
+    <i class="bi bi-whatsapp me-2"></i> Solicitar orçamento no WhatsApp
+</button>
 </body>
 
 </html>

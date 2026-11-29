@@ -1,10 +1,20 @@
+header {
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
 
+main,
+#conteudo-principal {
+    margin: 0;
+    padding: 0;
+}
 
 .banner-colecoes {
     width: 100%;
     margin: 0;
     padding: 0;
     display: block;
+    border-bottom: 2px solid var(--dourado);
 }
 
 .banner-imagem {
@@ -18,175 +28,138 @@
     display: block;
     width: 100%;
     height: auto;
+    max-height: 520px;
     object-fit: cover;
-    vertical-align: bottom;
+    object-position: center;
 }
-
-
-
-
-#conteudo-principal {
-    margin-top: 0;
-    padding-top: 0;
-}
-
-main {
-    margin: 0;
-    padding: 0;
-    line-height: 0;
-}
-
-header {
-    margin-bottom: 0;
-    padding-bottom: 0;
-}
-
-
-
 
 .segunda-parte {
     text-align: center;
-    padding: 50px 20px;
+    padding: 72px 20px;
+    background-color: var(--rosa-claro);
+    background-image: radial-gradient(circle at top center, rgba(198, 161, 91, 0.08), transparent 60%);
 }
 
-.segunda-parte h2 {
+.matrizes-africanas {
+    text-align: center;
+    padding: 72px 20px 90px;
+    background-color: var(--branco);
+    border-top: 1px solid var(--rosa-borda);
+}
+
+.segunda-parte h2,
+.matrizes-africanas h2 {
     font-family: var(--fonte-titulo);
-    color: var(--texto);
-    font-size: 30px;
-    margin-bottom: 35px;
+    color: var(--rosa-principal);
+    font-size: clamp(2.1rem, 4.2vw, 2.9rem);
+    margin: 0 auto 44px;
+    position: relative;
 }
 
-
+.segunda-parte h2::after,
+.matrizes-africanas h2::after {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--dourado), transparent);
+    margin: 14px auto 0;
+}
 
 .cards,
 .container-cards {
     display: flex;
-    gap: 30px;
+    flex-wrap: wrap;
     justify-content: center;
     align-items: stretch;
-    flex-wrap: wrap;
+    gap: 28px;
     width: 100%;
-    max-width: 1250px;
-    margin: 30px auto 0;
+    max-width: 1180px;
+    margin: 0 auto;
 }
 
-
-
-
-.card-colecao {
-    flex: 0 1 280px;
+.segunda-parte .card-colecao,
+.matrizes-africanas .card-colecao {
+    flex: 0 0 calc(33.333% - 19px);
     box-sizing: border-box;
-    background-color: var(--branco);
-    border: 1px solid #f0dce4;
-    border-radius: 16px;
-    padding: 15px;
-    overflow: hidden;
-
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
-
-    transition: transform 0.3s ease,
-                box-shadow 0.3s ease;
+    background-color: var(--fundo-card);
+    border: 1px solid rgba(198, 161, 91, 0.5);
+    border-radius: 220px 220px 26px 26px;
+    padding: 18px 18px 28px;
+    box-shadow: 0 14px 34px var(--sombra-card);
+    transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
 }
 
-.card-colecao:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+.segunda-parte .card-colecao:hover,
+.matrizes-africanas .card-colecao:hover {
+    transform: translateY(-8px);
+    border-color: var(--dourado);
+    box-shadow: 0 22px 46px var(--sombra-luxo);
 }
 
-
-
-
-.card-colecao img {
-    display: block;
-    width: 100%;
-    height: 290px;
-    object-fit: contain;
-    border-radius: 10px;
-    background-color: #fbf5f7;
-}
-
-
-
+.segunda-parte .card-colecao img,
+.matrizes-africanas .card-colecao img,
 .card-video video {
     display: block;
     width: 100%;
-    height: 290px;
-    object-fit: contain;
-    border-radius: 10px;
-    background-color: #f5f2ee;
+    height: 380px;
+    object-fit: cover;
+    object-position: center top;
+    padding: 6px;
+    background: rgba(198, 161, 91, 0.14);
+    border: 1.5px solid var(--dourado);
+    border-radius: 205px 205px 16px 16px;
 }
 
-
-
-
-.card-colecao h3 {
-    margin: 18px 0 5px;
+.segunda-parte .card-colecao h3,
+.matrizes-africanas .card-colecao h3 {
+    margin: 22px 6px 8px;
     font-family: var(--fonte-titulo);
-    color: var(--texto);
-    font-size: 17px;
+    color: var(--rosa-escuro);
+    font-size: clamp(1.28rem, 2vw, 1.48rem);
     font-weight: 600;
-    line-height: 1.4;
+    line-height: 1.35;
 }
-
-
-.matrizes-africanas {
-    text-align: center;
-    padding: 50px 20px;
-}
-
-.matrizes-africanas h2 {
-    font-family: var(--fonte-titulo);
-    color: var(--texto);
-    font-size: 30px;
-    margin-bottom: 35px;
-}
-
-
 
 @media (max-width: 992px) {
-
     .cards,
     .container-cards {
-        gap: 25px;
+        gap: 24px;
     }
 
-    .card-colecao {
-        flex-basis: 260px;
+    .segunda-parte .card-colecao,
+    .matrizes-africanas .card-colecao {
+        flex: 0 0 calc(50% - 12px);
     }
 
+    .segunda-parte .card-colecao img,
+    .matrizes-africanas .card-colecao img,
+    .card-video video {
+        height: 340px;
+    }
 }
 
 @media (max-width: 600px) {
-
     .segunda-parte,
     .matrizes-africanas {
-        padding: 35px 15px;
-    }
-
-    .segunda-parte h2,
-    .matrizes-africanas h2 {
-        font-size: 25px;
+        padding: 46px 16px;
     }
 
     .cards,
     .container-cards {
-        gap: 20px;
-        margin-top: 20px;
+        gap: 22px;
     }
 
-    .card-colecao {
-        flex: 0 1 100%;
-        max-width: 340px;
+    .segunda-parte .card-colecao,
+    .matrizes-africanas .card-colecao {
+        flex: 0 0 100%;
+        max-width: 380px;
+        margin: 0 auto;
     }
 
-    .card-colecao img,
+    .segunda-parte .card-colecao img,
+    .matrizes-africanas .card-colecao img,
     .card-video video {
-        height: 300px;
+        height: 340px;
     }
-
-    .card-colecao h3 {
-        font-size: 16px;
-    }
-
 }
-

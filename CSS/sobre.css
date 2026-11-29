@@ -1,61 +1,161 @@
-
-
-.titulo-sobre {
-   color:  #60434E;
-   margin-left: 50px;
+main > section {
+    width: 100%;
+    padding: 70px 20px;
 }
 
+#sobre {
+    background-color: var(--rosa-claro);
+    background-image: radial-gradient(circle at top center, rgba(198, 161, 91, 0.08), transparent 60%);
+}
+
+main > section:nth-of-type(2) {
+    background-color: var(--branco);
+    border-top: 1px solid var(--rosa-borda);
+    padding: 72px 20px 90px;
+}
+
+.titulo-sobre,
+.titulo-producao {
+    max-width: 900px;
+    margin: 0 auto 20px;
+    text-align: center;
+}
+
+.titulo-sobre h1 {
+    font-family: var(--fonte-titulo);
+    color: var(--rosa-principal);
+    font-size: clamp(2.2rem, 4.8vw, 3.3rem);
+    margin: 0;
+}
+
+.titulo-producao h2 {
+    font-family: var(--fonte-titulo);
+    color: var(--rosa-principal);
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    margin: 0;
+}
+
+.titulo-sobre h1::after,
+.titulo-producao h2::after {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--dourado), transparent);
+    margin: 14px auto 0;
+}
 
 .frase-de-efeito {
-    margin-left: 120px;
-    color: #C6A15B;
-    margin-top: 20px;
-    margin-bottom: 40px;
+    max-width: 880px;
+    margin: 28px auto 46px;
+    padding: 24px 30px;
+    text-align: center;
+    background-color: var(--fundo-card);
+    border-left: 4px solid var(--dourado);
+    border-right: 4px solid var(--dourado);
+    border-top: 1px solid rgba(198, 161, 91, 0.35);
+    border-bottom: 1px solid rgba(198, 161, 91, 0.35);
+    border-radius: 18px;
+    box-shadow: 0 10px 28px var(--sombra-card);
+}
+
+.frase-de-efeito h2 {
+    font-family: var(--fonte-titulo);
+    font-size: clamp(1.2rem, 2.5vw, 1.65rem);
+    color: var(--dourado-texto);
+    line-height: 1.5;
+    margin: 0;
 }
 
 .biografia {
-    
-    font-family: 'Lato';
-    src: url('../fontes/Lato-Bold.ttf') format('truetype');
-    font-weight: 600;
-    font-display: swap;
-    color: rgba(117, 70, 90, 0.85);
-display: flex;
-    flex-direction: row-reverse;
-    align-items: center;
-    margin-bottom: 50px;
+    max-width: 1160px;
+    margin: 0 auto;
     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 32px;
 }
 
 .descricao-biografia {
-    margin-left: 50px;
-    margin-right: 50px;
+    flex: 1.4 1 480px;
+    background-color: var(--fundo-card);
+    padding: 38px 36px;
+    border-radius: 22px;
+    border: 1px solid rgba(198, 161, 91, 0.45);
+    box-shadow: 0 14px 34px var(--sombra-card);
+}
+
+.descricao-biografia p {
+    color: var(--texto-secundario);
+    font-size: 16.5px;
+    line-height: 1.8;
+    margin: 0;
+    text-align: left;
 }
 
 .depoimento {
-    margin-left: 50px;
-    margin-bottom: 50px;
-    
+    flex: 1 1 360px;
+    max-width: 440px;
+    background-color: var(--fundo-card);
+    padding: 14px;
+    border-radius: 24px;
+    border: 1.5px solid var(--dourado);
+    box-shadow: 0 16px 38px var(--sombra-luxo);
 }
 
-.titulo-producao {
-    margin-left: 50px;
-    color: #60434E;
+.depoimento iframe,
+.depoimento video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    border-radius: 16px;
+    border: none;
+    background-color: #1B1216;
+    object-fit: cover;
 }
 
 .descricao-producao {
-    
-     font-family: 'Lato';
-    src: url('../fontes/Lato-Bold.ttf') format('truetype');
-    font-weight: 600;
-    font-display: swap;
-    color: rgba(117, 70, 90, 0.85);
-    margin-left: 50px;
+    max-width: 720px;
+    margin: 0 auto 36px;
+    text-align: center;
+}
+
+.descricao-producao p {
+    color: var(--texto-secundario);
+    font-size: 17px;
+    margin: 0;
+}
+
+main > section:nth-of-type(2) {
+    width: 100%;
+    background-color: var(--branco);
+    border-top: 1px solid var(--rosa-borda);
+    padding: 72px 24px 90px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .video-producao {
-    margin-left: 50px;
-    margin-bottom: 50px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 12px;
+    background-color: var(--fundo-card);
+    border: 1.5px solid var(--dourado);
+    border-radius: 24px;
+    box-shadow: 0 18px 42px var(--sombra-luxo);
 }
 
-
+.video-producao iframe,
+.video-producao video {
+    display: block;
+    width: 100%;
+    height: 580px;
+    border-radius: 16px;
+    border: none;
+    background-color: #1B1216;
+    object-fit: cover;
+}

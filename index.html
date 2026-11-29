@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -30,6 +29,26 @@
     </a>
 
     <header>
+        <div class="barra-acessibilidade" role="region" aria-label="Barra de acessibilidade">
+            <div class="container barra-acessibilidade-conteudo">
+                <div class="atalhos-acessibilidade">
+                    <a href="#conteudo-principal" accesskey="1">Ir para o conteúdo <span>1</span></a>
+                    <a href="#menuMedelin" accesskey="2">Ir para o menu <span>2</span></a>
+                    <a href="#rodape" accesskey="3">Ir para o rodapé <span>3</span></a>
+                </div>
+
+                <div class="controles-acessibilidade">
+                    <button type="button" id="btnDiminuirFonte" aria-label="Diminuir tamanho do texto">A-</button>
+                    <button type="button" id="btnResetFonte" aria-label="Tamanho normal do texto">A</button>
+                    <button type="button" id="btnAumentarFonte" aria-label="Aumentar tamanho do texto">A+</button>
+                    <button type="button" id="btnAltoContraste" aria-pressed="false">
+                        <i class="bi bi-circle-half" aria-hidden="true"></i> Alto Contraste
+                    </button>
+                    <a href="#rodape" class="link-mapa">Mapa do Site</a>
+                </div>
+            </div>
+        </div>
+
         <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top" aria-label="Navegação principal">
             <div class="container">
 
@@ -80,25 +99,20 @@
     </header>
 
     <main id="conteudo-principal">
-<section id="inicio" class="video-destaque" aria-label="Apresentação da Medelin">
-    <div class="container-video">
-        <video autoplay muted loop playsinline>
-            <source src="./imagens/video3.mp4" type="video/mp4">
-            Seu navegador não suporta vídeos.
-        </video>
-<div class="video-conteudo">
-    <!-- <h1 class="titulo-video">Arte sacra feita à mão com fé e carinho</h1> -->
-    <a href="#colecoes" class="btn-video">
-        Conheça nossas coleções
-    </a>
-</div>
-        <div class="video-conteudo">
-            <a href="#colecoes" class="btn-video">
-                Conheça nossas coleções
-            </a>
-        </div>
-    </div>
-</section>
+
+        <section id="inicio" class="video-destaque" aria-label="Apresentação da Medelin">
+            <div class="container-video">
+                <video autoplay muted loop playsinline>
+                    <source src="./imagens/video3.mp4" type="video/mp4">
+                    Seu navegador não suporta vídeos.
+                </video>
+                <div class="video-conteudo">
+                    <a href="#colecoes" class="btn-video">
+                        Conheça nossas coleções
+                    </a>
+                </div>
+            </div>
+        </section>
 
         <section id="colecoes" class="colecoes" aria-labelledby="titulo-colecoes">
 
@@ -126,7 +140,7 @@
 
                     <article class="card-colecao">
                         <img src="./imagens/Imagem da URL.png" alt="Imagem da Sagrada Família">
-                        <h3>Nossa Senhora das Graças</h3>
+                        <h3>Sagrada Familia</h3>
                         <a href="./HTML/Colecao.html" class="btn-colecao">
                             Conheça as peças
                         </a>
@@ -273,16 +287,13 @@
 
     </main>
 
-    <footer class="footer">
-
+    <footer class="footer" id="rodape">
         <div class="container">
-
             <div class="footer-conteudo">
 
                 <div class="footer-marca">
                     <h2>Medelin</h2>
                     <span>Ateliê</span>
-                    <img src="./imagens/logo.png" alt="Logo da Medelin Art Gesso">
                     <p>
                         Arte sacra produzida com cuidado,
                         dedicação e carinho em cada detalhe.
@@ -302,21 +313,32 @@
                     <h3>Vamos conversar?</h3>
                     <p>
                         Tem uma ideia especial?
-                        Entre em contato e solicite seu orçamento.
+                        Entre em contato pelo WhatsApp.
                     </p>
-                    <a href="#personalizados" class="btn-footer">
-                        Solicitar orçamento
+                    <a href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20Medelin%20Ateli%C3%AA!%20Gostaria%20de%20conversar%20sobre%20uma%20pe%C3%A7a."
+                        target="_blank" rel="noopener noreferrer" class="btn-footer">
+                        <i class="bi bi-whatsapp me-2" aria-hidden="true"></i> Chamar no WhatsApp
                     </a>
+
+                    <div class="footer-redes">
+                        <a href="https://www.instagram.com/USUARIO_DO_INSTAGRAM" target="_blank"
+                            rel="noopener noreferrer" aria-label="Instagram da Medelin Ateliê">
+                            <i class="bi bi-instagram" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer"
+                            aria-label="WhatsApp da Medelin Ateliê">
+                            <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                        </a>
+                    </div>
                 </div>
 
             </div>
 
             <div class="footer-final">
                 <p>© Medelin Art Gesso. Todos os direitos reservados.</p>
+                <p class="credito-equipe">Desenvolvido pela equipe <strong>Annie</strong></p>
             </div>
-
         </div>
-
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
@@ -337,9 +359,7 @@
             position: 'R'
         });
     </script>
- <button type="submit" class="btn-personalizado">
-    <i class="bi bi-whatsapp me-2"></i> Solicitar orçamento no WhatsApp
-</button>
+
 </body>
 
 </html>

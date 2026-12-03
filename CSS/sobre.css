@@ -8,12 +8,6 @@ main > section {
     background-image: radial-gradient(circle at top center, rgba(198, 161, 91, 0.08), transparent 60%);
 }
 
-main > section:nth-of-type(2) {
-    background-color: var(--branco);
-    border-top: 1px solid var(--rosa-borda);
-    padding: 72px 20px 90px;
-}
-
 .titulo-sobre,
 .titulo-producao {
     max-width: 900px;
@@ -37,12 +31,8 @@ main > section:nth-of-type(2) {
 
 .titulo-sobre h1::after,
 .titulo-producao h2::after {
-    content: "";
-    display: block;
-    width: 90px;
-    height: 2px;
-    background: linear-gradient(90deg, transparent, var(--dourado), transparent);
-    margin: 14px auto 0;
+    display: none;
+    content: none;
 }
 
 .frase-de-efeito {
